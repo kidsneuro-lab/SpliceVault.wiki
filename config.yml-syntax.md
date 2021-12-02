@@ -3,7 +3,7 @@ Note:
 * 'shinyapps' is when this application is hosted on https://www.shinyapps.io/
 * This uses the R [config](https://cran.r-project.org/web/packages/config/vignettes/introduction.html) package to identify the appropriate configuration depending on where the app is running
 
-```json
+```yaml
 default:
   dataconnection:
     dbname: 'missplicing'
