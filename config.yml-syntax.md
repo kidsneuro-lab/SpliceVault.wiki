@@ -19,6 +19,6 @@ shinyapps:
   dataconnection:
     host: '<ip/host>'
     port: <port>
-    user: 'misspl_user'
+    user: '<user>'
     password: '<password>'
 ```
