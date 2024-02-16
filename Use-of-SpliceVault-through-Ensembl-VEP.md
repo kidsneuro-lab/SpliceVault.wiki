@@ -60,8 +60,6 @@ https://www.ensembl.org/info/docs/tools/vep/script/vep_filter.html
 
 # What do the SpliceVault fields mean?
 
-# What do the SpliceVault fields mean?
-
 |Field| Description  |
 |--|--|
 | SpliceVault_top_events | List of SpliceVault top events with the following colon-separated fields per event: rank:type:transcript_impact:percent_of_supporting_samples:frame |
